@@ -1,0 +1,8 @@
+{
+  "/about/page": "app/about/page.js",
+  "/api/v1/[...path]/route": "app/api/v1/[...path]/route.js",
+  "/checkout/page": "app/checkout/page.js",
+  "/dressing/page": "app/dressing/page.js",
+  "/page": "app/page.js",
+  "/shop/page": "app/shop/page.js"
+}

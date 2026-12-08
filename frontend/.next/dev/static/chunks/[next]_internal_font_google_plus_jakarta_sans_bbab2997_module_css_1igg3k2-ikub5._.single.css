@@ -1,0 +1,20 @@
+/* [next]/internal/font/google/plus_jakarta_sans_bbab2997.module.css [app-client] (css) */
+@font-face {
+  font-family: Plus Jakarta Sans Fallback;
+  src: local(Arial);
+  ascent-override: 98.88%;
+  descent-override: 21.15%;
+  line-gap-override: 0.0%;
+  size-adjust: 104.98%;
+}
+
+.plus_jakarta_sans_bbab2997-module__FMTFTa__className {
+  font-family: Plus Jakarta Sans, Plus Jakarta Sans Fallback;
+  font-style: normal;
+}
+
+.plus_jakarta_sans_bbab2997-module__FMTFTa__variable {
+  --font-jakarta: "Plus Jakarta Sans", "Plus Jakarta Sans Fallback";
+}
+
+/*# sourceMappingURL=%5Bnext%5D_internal_font_google_plus_jakarta_sans_bbab2997_module_css_1igg3k2-ikub5._.single.css.map*/
